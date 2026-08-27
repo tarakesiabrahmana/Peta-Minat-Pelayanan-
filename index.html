@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6c63ff">
+<title>Peta Minat Pelayanan</title>
+<style>
+:root{--ink:#243047;--muted:#667085;--bg:#f5f7fb;--card:#fff;--accent:#6c63ff;--light:#ecebff;--border:#e4e7ec}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:900px;margin:auto;padding:24px 16px 48px}.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;box-shadow:0 8px 30px rgba(16,24,40,.05)}
+.cover{max-width:760px;margin:35px auto 0;padding:50px 54px;position:relative;overflow:hidden;background:linear-gradient(145deg,#fff,#fbfbff)}
+.cover:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-120px;top:-125px;background:#f0efff}.cover:after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;left:-90px;bottom:-80px;background:#f6f7fb}.cover>*{position:relative;z-index:1}
+.mark{font-size:12px;letter-spacing:.22em;font-weight:900;color:var(--accent);margin-bottom:20px}.line{width:42px;height:3px;background:var(--accent);margin-bottom:28px}.kicker{font-size:11px;letter-spacing:.18em;font-weight:800;color:#98a2b3;margin-bottom:14px}
+h1{font-size:42px;line-height:1.12;letter-spacing:-.03em;margin:0 0 18px}.cover h1 em{font-style:normal;color:var(--accent)}.subtitle{color:var(--muted);line-height:1.6}.cover .subtitle{max-width:570px;font-size:16px;margin-bottom:28px}
+.info{display:flex;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:18px 0;margin-bottom:24px}.info div{flex:1;padding:0 18px;border-right:1px solid var(--border)}.info div:first-child{padding-left:0}.info div:last-child{border:0}.info b{display:block;font-size:22px}.info small{color:var(--muted)}
+.note{display:flex;gap:10px;margin-bottom:24px}.dot{width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:6px;flex:none}.note p{margin:0;color:var(--muted);font-size:13px}
+.name{margin:0 0 14px}.name label span{font-weight:400;color:var(--muted)}input[type=text]{width:100%;padding:13px;border:1px solid var(--border);border-radius:10px;font-size:16px;margin-top:7px}
+button{border:0;border-radius:12px;padding:13px 20px;font-size:15px;font-weight:800;cursor:pointer}.primary{background:var(--accent);color:#fff}.secondary{background:#eef0f5;color:var(--ink)}.full{width:100%;display:flex;justify-content:space-between}.hidden{display:none}
+.progress{height:9px;background:#e9edf5;border-radius:99px;overflow:hidden;margin:18px 0}.bar{height:100%;background:var(--accent);transition:.2s}.qnum{font-weight:800;color:var(--accent)}.situation{font-size:21px;line-height:1.45;font-weight:800;margin:8px 0 22px}
+.statement{border:1px solid var(--border);border-radius:15px;padding:16px;margin:12px 0}.statement p{margin:0 0 13px;line-height:1.5}.scale{display:flex;gap:7px}.scale label{flex:1}.scale input{display:none}.scale span{display:block;text-align:center;border:1px solid var(--border);border-radius:10px;padding:10px 4px;color:var(--muted);font-weight:800;cursor:pointer}.scale input:checked+span{background:var(--light);border-color:var(--accent);color:var(--accent)}.scale-desc{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:7px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}.error{color:#b42318;font-size:14px;margin-top:10px}.score{margin:18px 0}.scorehead{display:flex;justify-content:space-between;font-weight:800}.track{height:12px;background:#edf0f5;border-radius:99px;overflow:hidden;margin-top:7px}.fill{height:100%;background:var(--accent)}.recommend{margin-top:26px;padding:20px;background:#f7f6ff;border-radius:16px}.tag{display:inline-block;padding:8px 11px;background:#fff;border:1px solid #dcd9ff;border-radius:99px;margin:5px 4px 0 0;font-weight:700}.smallnote{margin-top:16px;padding:13px;border-radius:12px;background:#f8f9fb;color:var(--muted);font-size:13px;line-height:1.5}
+@media(max-width:600px){.wrap{padding:14px 12px 35px}.cover{margin-top:10px;padding:34px 23px}.cover h1{font-size:31px}.card{padding:20px}.info div{padding:0 8px}.info b{font-size:19px}.info small{font-size:10px}.situation{font-size:19px}.scale span{padding:9px 2px;font-size:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section id="intro" class="card cover">
+<div class="mark">PETA</div><div class="line"></div><div class="kicker">PELAYANAN GEREJA</div>
+<h1>Temukan tempatmu untuk<br><em>bertumbuh & melayani.</em></h1>
+<p class="subtitle">Kenali kecenderungan, minat, dan potensi pelayanan yang paling dekat dengan dirimu.</p>
+<div class="info"><div><b>8</b><small>Situasi</small></div><div><b>5</b><small>Bidang pelayanan</small></div><div><b>1–5</b><small>Skala</small></div></div>
+<div class="note"><span class="dot"></span><p>Tidak ada jawaban benar atau salah. Jawablah sesuai dengan dirimu.</p></div>
+<div class="name"><label><b>Nama <span>(opsional)</span></b></label><input id="participant" type="text" autocomplete="name" placeholder="Tulis nama kamu"></div>
+<button class="primary full" onclick="start()">Mulai Pemetaan <span>→</span></button>
+</section>
+
+<section id="quiz" class="card hidden">
+<div class="qnum" id="qnum"></div><div class="progress"><div class="bar" id="bar"></div></div>
+<div class="situation" id="situation"></div><div id="statements"></div>
+<div id="error" class="error hidden">Mohon beri nilai untuk semua pernyataan.</div>
+<div class="nav"><button class="secondary" id="back" onclick="prev()">← Kembali</button><button class="primary" id="next" onclick="next()">Lanjut →</button></div>
+</section>
+
+<section id="result" class="card hidden">
+<h2>🌟 Hasil Peta Minat Pelayanan</h2><p id="greeting" class="subtitle"></p><div id="scores"></div>
+<div class="recommend"><h3>Rekomendasi pelayanan yang dapat dieksplor</h3><div id="recs"></div>
+<div class="smallnote">Hasil ini merupakan alat eksplorasi minat dan kecenderungan, bukan penilaian kemampuan tetap. Pelayanan dapat terus dikembangkan melalui pengalaman, pelatihan, dan pendampingan.</div></div>
+<div class="nav"><button class="secondary" onclick="restart()">↻ Isi Ulang</button><button class="primary" onclick="downloadResult()">↓ Simpan Hasil</button></div>
+</section>
+</div>
+
+<script>
+const Q=[
+["Kamu bergabung dalam kelompok yang anggotanya belum terlalu saling mengenal.",[
+["Saya mudah memulai percakapan untuk membuat suasana lebih cair.",{K:1}],
+["Saya cepat menyadari jika ada seseorang yang belum nyaman atau terlibat.",{P:1}],
+["Saya terdorong membantu kelompok menentukan apa yang perlu dilakukan terlebih dahulu.",{L:1}],
+["Saya spontan mendapatkan ide aktivitas yang membuat anggota mudah berbaur.",{C:1}]]],
+["Dalam sebuah kegiatan, orang yang bertugas menyampaikan informasi tiba-tiba berhalangan.",[
+["Saya cukup percaya diri untuk maju dan menyampaikan informasi tersebut.",{K:1}],
+["Saya akan memastikan orang yang mengambil alih merasa didukung.",{P:1}],
+["Saya membantu menentukan siapa yang tepat mengambil alih dan memastikan pergantian lancar.",{L:1}],
+["Saya tertarik mencari cara penyampaian yang membuat peserta mudah memahami informasi.",{K:.75,C:.25}]]],
+["Dalam diskusi, ada seseorang yang hampir tidak pernah berbicara.",[
+["Saya membuka kesempatan agar ia bisa menyampaikan pendapat.",{K:.8,P:.2}],
+["Saya ingin mengetahui alasan yang membuatnya memilih diam.",{P:1}],
+["Saya mencari cara agar pembagian peran memungkinkan semua orang berkontribusi.",{L:.8,P:.2}],
+["Saya tertarik mengubah metode diskusi agar orang pendiam mudah berpartisipasi.",{C:.8,P:.2}]]],
+["Kamu diminta membantu sebuah kelas Sekolah Minggu.",[
+["Saya menikmati menjelaskan cerita dengan bahasa yang mudah dimengerti anak-anak.",{K:1}],
+["Saya tertarik mengenal karakter setiap anak dan memperhatikan kebutuhannya.",{P:1}],
+["Saya nyaman menjaga kelas tetap terarah ketika anak mulai kehilangan fokus.",{L:.75,P:.25}],
+["Saya senang membuat permainan atau aktivitas kreatif untuk membantu anak belajar.",{C:.8,P:.2}]]],
+["Tim musik sedang berlatih dan merasa penampilan belum terdengar menyatu.",[
+["Saya mudah memperhatikan nada, tempo, atau bagian lagu yang belum tepat.",{M:1}],
+["Saya nyaman mencoba bagian vokal sambil menyesuaikan diri dengan anggota lain.",{M:1}],
+["Saya tertarik mencoba alat atau bagian musik yang melengkapi keseluruhan lagu.",{M:1}],
+["Saya memperhatikan bagaimana musik mendukung suasana ibadah.",{M:.9,P:.1}]]],
+["Gereja akan membuat materi publikasi untuk sebuah acara.",[
+["Saya memperhatikan apakah pesan utama dapat dipahami dengan cepat.",{K:.8,C:.2}],
+["Saya memikirkan apakah materi membuat orang merasa tertarik dan diterima.",{P:.5,C:.5}],
+["Saya memastikan informasi, jadwal, dan kebutuhan publikasi tersusun lengkap.",{L:.8,C:.2}],
+["Saya menikmati memikirkan konsep visual, warna, layout, atau elemen desain.",{C:1}]]],
+["Kamu berada dalam tim dengan anggota yang memiliki cara kerja berbeda-beda.",[
+["Saya nyaman menyampaikan pendapat ketika ada sesuatu yang perlu dibicarakan.",{K:1}],
+["Saya berusaha memahami kebutuhan dan cara kerja anggota lain.",{P:1}],
+["Saya bersedia mengambil tanggung jawab ketika tim membutuhkan seseorang untuk mengarahkan.",{L:1}],
+["Saya senang menggabungkan ide anggota berbeda menjadi konsep baru.",{C:1}]]],
+["Bayangkan kamu sudah beberapa waktu terlibat dalam pelayanan gereja. Hal apa yang paling membuatmu ingin terus berkembang?",[
+["Kesempatan untuk berbicara, memandu, dan menyampaikan sesuatu kepada orang lain.",{K:1}],
+["Kesempatan untuk mengenal, mendampingi, dan melihat orang lain bertumbuh.",{P:1}],
+["Kesempatan untuk mengambil tanggung jawab dan membantu tim mencapai tujuan.",{L:1}],
+["Kesempatan untuk menciptakan sesuatu melalui musik, visual, teknologi, atau ide baru.",{M:.5,C:.5}]]]
+];
+
+const CAT={K:"Komunikasi & Penghubung",P:"Pendamping & Kepedulian",L:"Kepemimpinan & Koordinasi",M:"Musik & Pujian",C:"Kreatif & Multimedia"};
+let pos=0, ans=Array.from({length:8},()=>Array(4).fill(0)), participant="";
+
+function start(){participant=document.getElementById("participant").value.trim();intro.classList.add("hidden");quiz.classList.remove("hidden");render();scrollTo(0,0)}
+function render(){
+const q=Q[pos];qnum.textContent="Situasi "+(pos+1)+" dari 8";bar.style.width=((pos+1)/8*100)+"%";situation.textContent=q[0];
+statements.innerHTML=q[1].map((x,j)=>`<div class="statement"><p><b>${String.fromCharCode(65+j)}.</b> ${x[0]}</p><div class="scale">${[1,2,3,4,5].map(n=>`<label><input type="radio" name="s${j}" ${ans[pos][j]===n?"checked":""} onchange="setAns(${j},${n})"><span>${n}</span></label>`).join("")}</div><div class="scale-desc"><span>Sangat tidak sesuai</span><span>Sangat sesuai</span></div></div>`).join("");
+back.style.visibility=pos===0?"hidden":"visible";next.textContent=pos===7?"Lihat Hasil →":"Lanjut →";error.classList.add("hidden")
+}
+function setAns(j,n){ans[pos][j]=n;error.classList.add("hidden")}
+function next(){if(ans[pos].some(v=>!v)){error.classList.remove("hidden");return}if(pos<7){pos++;render();scrollTo(0,0)}else showResult()}
+function prev(){if(pos>0){pos--;render();scrollTo(0,0)}}
+function scores(){
+let raw={K:0,P:0,L:0,M:0,C:0},max={K:0,P:0,L:0,M:0,C:0};
+Q.forEach((q,qi)=>q[1].forEach((x,ai)=>Object.entries(x[1]).forEach(([k,w])=>{raw[k]+=ans[qi][ai]*w;max[k]+=5*w})));
+let s={};Object.keys(CAT).forEach(k=>s[k]=Math.round(raw[k]/max[k]*100));return s
+}
+function recs(s){
+return [["MC",s.K*.45+s.L*.15+s.P*.2+s.C*.2],["Moderator",s.K*.4+s.P*.2+s.L*.3],["Public Speaking",s.K*.65+s.P*.15+s.L*.1+s.C*.1],["Pendamping Kelompok",s.P*.65+s.K*.15+s.L*.1],["Mentoring",s.P*.55+s.L*.2+s.K*.15],["Follow-up",s.P*.6+s.K*.25+s.L*.15],["Guru Sekolah Minggu",s.P*.3+s.L*.25+s.K*.2+s.C*.15+s.M*.1],["Koordinator",s.L*.55+s.K*.15+s.P*.2],["Singer / Vokal",s.M*.65+s.K*.15+s.P*.1+s.L*.1],["Pemusik",s.M*.7+s.L*.15+s.P*.1],["Worship",s.M*.55+s.P*.2+s.K*.1+s.L*.15],["Desain",s.C*.75+s.K*.1+s.P*.1],["Publikasi / Konten",s.C*.45+s.K*.35+s.L*.1+s.P*.1],["Dokumentasi",s.C*.65+s.M*.15+s.K*.1],["Multimedia",s.C*.55+s.L*.2+s.K*.1+s.M*.1]].sort((a,b)=>b[1]-a[1]).slice(0,5)
+}
+function showResult(){
+const s=scores();quiz.classList.add("hidden");result.classList.remove("hidden");
+greeting.textContent=participant?"Hasil untuk "+participant+". Berikut gambaran kecenderungan pelayananmu berdasarkan jawaban yang diberikan.":"Berikut gambaran kecenderungan pelayananmu berdasarkan jawaban yang diberikan.";
+document.getElementById("scores").innerHTML=Object.entries(s).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div class="score"><div class="scorehead"><span>${CAT[k]}</span><span>${v}%</span></div><div class="track"><div class="fill" style="width:${v}%"></div></div></div>`).join("");
+const r=recs(s);document.getElementById("recs").innerHTML=r.map((x,j)=>`<span class="tag">${j+1}. ${x[0]}</span>`).join("");window.current={s,r};scrollTo(0,0)
+}
+function downloadResult(){
+if(!window.current)return;let s=window.current.s,r=window.current.r;
+let lines=["PETA MINAT PELAYANAN",participant?"Nama: "+participant:"","","SKOR KATEGORI:",...Object.entries(s).sort((a,b)=>b[1]-a[1]).map(([k,v])=>CAT[k]+": "+v+"%"),"","REKOMENDASI:",...r.map((x,j)=>(j+1)+". "+x[0]),"","Catatan: Hasil ini merupakan alat eksplorasi minat dan kecenderungan, bukan penilaian kemampuan tetap."];
+let a=document.createElement("a"),u=URL.createObjectURL(new Blob([lines.join("\\n")],{type:"text/plain;charset=utf-8"}));a.href=u;a.download="hasil-peta-minat-pelayanan.txt";document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000)
+}
+function restart(){pos=0;ans=Array.from({length:8},()=>Array(4).fill(0));participant="";result.classList.add("hidden");intro.classList.remove("hidden");scrollTo(0,0)}
+</script>
+</body>
+</html>
